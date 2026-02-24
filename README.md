@@ -1,0 +1,2 @@
+# Niorangbanyakomong
+Hanya membagikan stiker
